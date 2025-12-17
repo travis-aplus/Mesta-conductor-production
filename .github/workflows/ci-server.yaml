@@ -131,7 +131,7 @@ jobs:
 
       - name: Amazon ECR Login
         id: login-ecr
-        uses: aws-actions/amazon-ecr-login@v1.7.0
+        uses: aws-actions/amazon-ecr-login@v2.0.1
 
       - name: Build and push to Amazon ECR
         id: build
