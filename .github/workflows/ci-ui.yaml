@@ -141,7 +141,7 @@ jobs:
 
       - name: Amazon ECR Login
         id: login-ecr
-        uses: aws-actions/amazon-ecr-login@v1.7.0
+        uses: aws-actions/amazon-ecr-login@v2.0.1
       
       - name: Set Up Node
         uses: actions/setup-node@v4
